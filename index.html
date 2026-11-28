@@ -547,8 +547,7 @@ function berandaHtml(){
       <span class="trend">${icon('battery')} Tegangan <span id="v-volt2">—</span> V</span>
       <div class="bar"><i id="v-bar" style="width:0%"></i></div>
       <div class="pws"><span>Daya · tren live</span><svg class="viz" id="sp-pw" viewBox="0 0 120 40" preserveAspectRatio="none" style="color:#FDBA74;width:100%;max-width:none;height:46px"></svg></div>
-      <div class="subs">
-        <div class="sub"><span>Daya (INA219)</span><b><span id="v-pw">—</span><small id="u-pw">W</small></b></div>
+      <div class="subs" style="grid-template-columns:1fr">
         <div class="sub"><span>Arus</span><b><span id="v-ma">—</span><small>mA</small></b></div>
       </div>
       <div class="whl">Sisa energi ≈ <b id="v-wh">—</b> Wh dari ${S.cal.cap} Wh</div>
